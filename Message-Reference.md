@@ -12,7 +12,9 @@ bot code, templates or scripts. Cuebot and Streamer.bot users mostly need
   the [Bot address](Settings#connection) setting, `ws://127.0.0.1:9000/` by default. Plain `ws://`
   and secure `wss://` both work.
 - There's no login or password, and no ping/keep-alive is needed.
-- One message is one WebSocket **text** frame.
+- One message is one WebSocket **text** frame. A command may be at most **16,384 characters**
+  (longer ones are refused with `too_long`, from ChatLink 0.3.2; real commands are a few hundred
+  characters at most).
 - If the connection can't be made or drops, ChatLink waits **Retry every** seconds (30) and calls
   again, forever. After every successful connect it sends `hello`, `capabilities` and a full
   `stats`.
@@ -64,7 +66,8 @@ So this still works, and the title shows `he said "hi" to me`:
 **Tip:** put free text (`msg`) **last** in your template. That's where broken quotes do the least
 harm.
 
-If nothing can be read, ChatLink answers `result` / `refused` / `parse` and, if it can spot them
+If nothing can be read, ChatLink answers `result` / `refused` / `parse` (or `too_long` for a
+command over 16,384 characters) and, if it can spot them
 in the text, includes the `redemptionId` and `rewardId`, with `"refundable": true` when there's a
 redemption id, so your bot can still refund. (On the title screen it answers with an `error`
 message instead, without the ids.)
@@ -239,7 +242,8 @@ a world is open.)
 ### `error`
 
 Only on the title screen, when a message couldn't be read at all:
-`{"type":"error","v":1,"reason":"parse","raw":"…"}`. In a world, the same problem comes back as a
+`{"type":"error","v":1,"reason":"parse","raw":"…"}` (`reason` is `too_long` for a message over
+16,384 characters). In a world, the same problem comes back as a
 `result` with reason `parse`.
 
 ---
@@ -251,6 +255,7 @@ Only on the title screen, when a message couldn't be read at all:
 | Reason | Meaning |
 |---|---|
 | `parse` | The message couldn't be read |
+| `too_long` | The message is longer than 16,384 characters (ChatLink 0.3.2 and newer) |
 | `unknown_effect` | No effect has that id; or a potion effect that doesn't exist in this Minecraft version |
 | `disabled` | The effect is switched off |
 | `paused` | Chat effects are paused (F8) |
