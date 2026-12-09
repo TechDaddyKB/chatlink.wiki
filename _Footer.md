@@ -1,0 +1,1 @@
+ChatLink is made by [Tech Daddy Digital](https://techdaddydigital.com) · [Download](https://github.com/TechDaddyKB/chatlink/releases) · [Report a problem](https://github.com/TechDaddyKB/chatlink/issues) · MIT licence
