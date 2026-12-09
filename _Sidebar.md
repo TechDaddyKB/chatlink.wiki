@@ -9,6 +9,7 @@
 
 **What it does**
 - [Effects](Effects)
+- [Mob Lists](Mob-Lists)
 - [Stats and Events](Stats-and-Events)
 
 **Bots**

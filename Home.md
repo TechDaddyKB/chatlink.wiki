@@ -28,6 +28,7 @@ something, and never loses an effect someone paid for with bits.
 | Hook it up to Streamer.bot | [Using with Streamer.bot](Using-with-Streamer.bot) |
 | Use it with something else, or on its own | [Other Bots and Using It on Its Own](Other-Bots-and-Using-It-on-Its-Own) |
 | See everything chat can do | [Effects](Effects) |
+| Fill in the mob lists | [Mob Lists](Mob-Lists) |
 | See every number it sends | [Stats and Events](Stats-and-Events) |
 | Change how it behaves | [Settings](Settings) |
 | Type commands or press keys in game | [Commands and Keys](Commands-and-Keys) |
@@ -62,7 +63,7 @@ multiplayer servers (yet).
 
 - **Basics:** [Getting Started](Getting-Started) · [How ChatLink Works](How-ChatLink-Works) ·
   [Settings](Settings) · [Commands and Keys](Commands-and-Keys) · [Hardcore and Revives](Hardcore-and-Revives)
-- **What it does:** [Effects](Effects) · [Stats and Events](Stats-and-Events)
+- **What it does:** [Effects](Effects) · [Mob Lists](Mob-Lists) · [Stats and Events](Stats-and-Events)
 - **Bots:** [Using with Cuebot](Using-with-Cuebot) · [Using with Streamer.bot](Using-with-Streamer.bot) ·
   [Other Bots and Using It on Its Own](Other-Bots-and-Using-It-on-Its-Own) · [Message Reference](Message-Reference)
 - **Ideas:** [Redeem Ideas](Redeem-Ideas)

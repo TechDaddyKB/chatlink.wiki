@@ -41,6 +41,8 @@ These are differences in **Minecraft** itself that ChatLink follows.
 | **Happy ghast** | 1.21.6 | `dist_happy_ghast_m` is always 0 before it. |
 | **Copper golem** | 1.21.9 | Not in the default lists. |
 | **Nautilus**, zombie nautilus, camel husk, parched | 1.21.11 | `dist_nautilus_m` is always 0 before it. |
+| **Sulfur cube** | 26.2 | Not in the default lists. |
+| **Frostbite** | 26.4 | Not in the default lists. |
 | **Potion effects** `infested`, `oozing`, `weaving`, `wind_charged` (in the bad-potion list) | 1.20.5 | Random `potion` picks skip them; naming one gets `unknown_effect`. |
 | **`kills_<mob>` keys** | — | There's one key for every mob that exists **and is switched on in your world**, so newer versions have more keys (`kills_breeze` from 1.21, `kills_creaking` from 1.21.4, `kills_happy_ghast` from 1.21.6…). Make overlays robust to a missing key on older versions. |
 
@@ -143,11 +145,15 @@ changed names. Java 25.
 
 ### 26.2 and 26.3
 
+You'll notice:
+- The sulfur cube.
+
 Under the hood: the open screen and toasts moved inside Minecraft. No visible difference.
 
 ### 26.4
 
 You'll notice:
+- The frostbite.
 - **`/chatlink test` has no tab completion** for effect names. Minecraft 26.4 only allows its own
   kinds of suggestions. The command itself works; type the effect name in full.
 - **Quilt** doesn't support 26.4 yet, and **Forge** has no 26.4 build.

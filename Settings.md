@@ -91,6 +91,7 @@ queue for bits until you switch it back on. [Effects](Effects) describes all 34.
 
 **About the mob lists:**
 
+- **Ready-made lists for every mob, sorted by damage:** [Mob Lists](Mob-Lists).
 - Use Minecraft's mob ids: `zombie`, `wither_skeleton`, `iron_golem`. You can write
   `minecraft:zombie` too. Mobs from other mods work with their full id, like `othermod:dragon`.
 - A mob may sit in one list only. If you put it in two, the first tier (low → medium → high →

@@ -170,6 +170,7 @@ despawn on their own, and carry the viewer's name (unless **Name tags on chat mo
 ### spawn
 
 Hostile mobs, from a tier (random mob from that tier's list) or a named mob.
+Every mob's id and a suggested tier: [Mob Lists](Mob-Lists).
 
 | Option | Values | Default |
 |---|---|---|
@@ -198,6 +199,7 @@ Can refuse with: `unknown_tier`, `tier_disabled`, `tier_list_empty`, `mob_not_al
 ### spawn_passive
 
 Passive animals from your **Passive mobs** list. Harmless.
+A ready-made passive list: [Mob Lists](Mob-Lists#core-lists).
 
 | Option | Values | Default |
 |---|---|---|
