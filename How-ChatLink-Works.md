@@ -210,4 +210,5 @@ which viewer's mob killed you. (Lightning damage can't be traced back: Minecraft
 made a bolt.) It's also how **F9 / `/chatlink clearmobs`** removes only chat's things: its mobs
 (hostile and passive), and any chat TNT that hasn't gone off yet, never your own animals. The tags
 are saved with the mobs, so this still works after you reload the world. Pets and iron golems that
-chat gives you are never removed by F9.
+chat gives you are never removed by F9, and neither is a chat mob you tame: once it has an owner,
+it's yours, so it no longer counts as chat's (not for F9, the live-mob limit or "damage by chat").

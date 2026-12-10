@@ -12,7 +12,7 @@ Change them in **Options › Controls › Key Binds**, under **ChatLink**.
 | Key | Default | What it does |
 |---|---|---|
 | **Pause / resume chat effects** | **F8** | The panic button. Pauses every chat effect at once; press again to resume. While paused, channel-point effects are refused (`paused`, so your bot refunds them) and bits effects stay in the queue. Your bot is told (`paused` / `resumed` event). |
-| **Remove chat mobs** | **F9** | Removes every mob chat spawned, in every dimension. Your own animals, and pets or golems chat gave you, are left alone. |
+| **Remove chat mobs** | **F9** | Removes every mob chat spawned, in every dimension. Your own animals, pets or golems chat gave you, and chat's mobs you've since tamed are left alone. |
 | **Revive (chat revive mode)** | *not set* | Revives you yourself when you're waiting for a chat revive in hardcore. Give it a key if you want one. |
 
 The pause also stays on if you leave the world: it's only cleared when you press F8 again, use

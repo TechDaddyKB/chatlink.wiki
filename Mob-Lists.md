@@ -260,14 +260,19 @@ These can be tamed too, but they hurt you, so they're in the damage tiers:
 - **ChatLink's [`pet`](Effects#pet) effect** gives you an already-tamed **wolf, cat or parrot** named
   after the viewer. Those are yours from the start, and **Remove chat mobs** (F9) never touches
   them.
-- **A mob chat spawned stays a "chat mob" after you tame it.** It keeps counting toward
-  **Most live chat mobs**, and **F9**, `/chatlink clearmobs` or a bot's `clear_mobs` command
-  **removes it, tame or not**. To keep a tamed chat mob for good, take ChatLink's mark off it while
-  you look at it (needs cheats on, for example through **Open to LAN**):
+- **A mob chat spawned becomes yours when you tame it** (from **ChatLink 0.3.3**). It stops
+  counting toward **Most live chat mobs**, and **F9**, `/chatlink clearmobs` and a bot's
+  `clear_mobs` command leave it alone. It keeps the viewer's name. This goes for anything with an
+  owner: horses, donkeys, mules, llamas, cats, parrots, wolves and nautiluses. Mobs you ride without
+  taming (camels, happy ghasts) and mobs that only trust you (allays, ocelots, axolotls) still
+  count as chat's.
+- **On ChatLink 0.3.2 and older**, a tamed chat mob is still removed by **F9**. To keep one, take
+  ChatLink's mark off it while you stand next to it (needs cheats on, for example through
+  **Open to LAN**):
   ```
   /tag @e[type=minecraft:horse,limit=1,sort=nearest] remove chatlink.mob
   ```
-  Change `horse` to the mob you tamed. It keeps the viewer's name.
+  Change `horse` to the mob you tamed.
 
 ## The full table
 

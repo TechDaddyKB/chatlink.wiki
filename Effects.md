@@ -207,7 +207,8 @@ A ready-made passive list: [Mob Lists](Mob-Lists#core-lists).
 | `count` (or `amount`) | 1 – **Most mobs per redeem** (5) | 1 |
 
 Needs **Passive mobs** switched on (otherwise `tier_disabled`). Passive chat mobs count toward
-**Most live chat mobs** and are removed by **Remove chat mobs**.
+**Most live chat mobs** and are removed by **Remove chat mobs**, until you tame one: then it's
+yours (see [Taming](Mob-Lists#taming)).
 
 Can refuse with: `tier_disabled`, `tier_list_empty`, `mob_not_allowed`, `unknown_mob`, `spawn_failed`.
 

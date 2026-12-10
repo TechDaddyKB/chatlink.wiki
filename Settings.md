@@ -133,7 +133,7 @@ These only apply to **channel-point** effects; bits effects always skip them.
 | **Grace after sleeping (s)** | `graceSleepSeconds` | 5 | 0–600 | Annoying and worse, after you wake up |
 | **Low health (half-hearts)** | `lowHealthThreshold` | 8 | 0–40 | Dangerous and Lethal (and high/boss mobs) while your health is below this. 8 half-hearts = 4 hearts. |
 | **Gap between harmful effects (s)** | `harmfulGapSeconds` | 10 | 0–600 | Annoying and worse, until this long after the last harmful effect |
-| **Most live chat mobs** | `maxLiveChatMobs` | 30 | 1–500 | Mob spawns, while this many chat mobs are alive (in all dimensions) |
+| **Most live chat mobs** | `maxLiveChatMobs` | 30 | 1–500 | Mob spawns, while this many chat mobs are alive (in all dimensions). Chat mobs you've tamed don't count. |
 
 Setting a grace to 0 turns that grace off. There's no setting for the **falling** rail: dangerous
 effects always wait while you're falling more than 3 blocks (only when the rails are on).
