@@ -76,6 +76,7 @@ and never attacks. Add it to any list if you want a very large, very confused zo
 ## Core lists
 
 These mobs are in **every Minecraft version ChatLink supports (1.20 and newer)**.
+Which passive mobs you can tame, and how: [Taming](#taming).
 
 **Passive mobs** (`mobsPassive`):
 
@@ -206,6 +207,67 @@ elder_guardian, ender_dragon, warden, wither
 
 Want gentler chaos? Leave the **High** or **Boss** boxes empty or switch those tiers off, and
 viewers can't spawn anything from them.
+
+## Taming
+
+Some passive mobs can become **yours**. This works the same on mobs chat spawns as on wild ones.
+How to do it in **Minecraft 26.4**, checked against the game's own code:
+
+### Passive mobs you can tame
+
+| Mob | Id | How to tame it | After that |
+|---|---|---|---|
+| Cat | `cat` | Hold **raw cod** or **raw salmon**, walk up slowly and feed it. Each fish has a **1 in 3** chance; hearts mean it worked. | Follows you, sits when you right-click it, and scares off creepers and phantoms. |
+| Parrot | `parrot` | Feed it **seeds**: wheat, melon, pumpkin, beetroot or torchflower seeds, or a pitcher pod. Each has a **1 in 10** chance. **Never feed a parrot a cookie: it kills it.** | Rides on your shoulder and copies nearby mob sounds. |
+| Horse | `horse` | With an **empty hand**, ride it again and again until hearts appear instead of it throwing you off. Feeding it sugar, wheat, apples, golden carrots or golden apples first makes it calmer. | Needs a **saddle** to steer. Can wear horse armour. |
+| Donkey, Mule | `donkey`, `mule` | Same as the horse. | Needs a saddle to steer. Can carry a **chest**. |
+| Zombie horse | `zombie_horse` | **From 1.21.11:** same as the horse; **red mushrooms** are its food. **Before 1.21.11** it can't be tamed. | Needs a saddle to steer. |
+| Skeleton horse | `skeleton_horse` | **Can't be tamed.** Minecraft ignores you unless it's already tame, and only the ones from a skeleton-trap lightning strike come tame. A chat-spawned one just wanders. | |
+
+### Passive mobs you can ride without taming
+
+| Mob | Id | How |
+|---|---|---|
+| Camel | `camel` | Already counts as tame: put a **saddle** on it and ride. Two players fit. Cactus feeds and breeds it. |
+| Camel husk | `camel_husk` | **From 1.21.11.** Like the camel: saddle it and ride. A rabbit's foot feeds and breeds it. |
+| Happy ghast | `happy_ghast` | **From 1.21.6.** Not tamed: put a **harness** on a grown-up one and ride it through the sky (up to four players). Snowballs feed it. |
+
+### Passive mobs that trust you instead
+
+These never become pets, but they stop running away or start helping.
+
+| Mob | Id | How |
+|---|---|---|
+| Allay | `allay` | Give it **any item**. It collects more of that item and brings them to you (or to a note block that just played). Take the item back to undo it. |
+| Ocelot | `ocelot` | Feed it **raw cod** or **raw salmon** until hearts appear. It stops running from you. (It never becomes a cat.) |
+| Axolotl | `axolotl` | Can't be tamed. Hold a **bucket of tropical fish** and it follows you; scoop it up in a **water bucket** to keep it. It helps you fight underwater mobs. |
+
+Every other mob in the passive list can't be tamed.
+
+### Tameable mobs in the other lists
+
+These can be tamed too, but they hurt you, so they're in the damage tiers:
+
+| Mob | Id | List | How |
+|---|---|---|---|
+| Wolf | `wolf` | Medium | Feed it **bones**, **1 in 3** chance each. A wolf from this list is sent **at** you, so you'd be taming it mid-fight. For a friendly wolf, use the [`pet`](Effects#pet) effect instead. |
+| Llama, Trader llama | `llama`, `trader_llama` | Low | Ride it again and again until hearts appear; wheat or hay bales help. It can carry a chest and wear a carpet. |
+| Nautilus, Zombie nautilus | `nautilus`, `zombie_nautilus` | Low | **From 1.21.11.** Feed it a **pufferfish** (or a bucket of pufferfish), **1 in 3** chance each. |
+| Fox | `fox` | Low | Never tamed. Breed two foxes with sweet berries or glow berries: the baby **trusts** you and defends you. |
+
+### Tamed chat mobs and ChatLink
+
+- **ChatLink's [`pet`](Effects#pet) effect** gives you an already-tamed **wolf, cat or parrot** named
+  after the viewer. Those are yours from the start, and **Remove chat mobs** (F9) never touches
+  them.
+- **A mob chat spawned stays a "chat mob" after you tame it.** It keeps counting toward
+  **Most live chat mobs**, and **F9**, `/chatlink clearmobs` or a bot's `clear_mobs` command
+  **removes it, tame or not**. To keep a tamed chat mob for good, take ChatLink's mark off it while
+  you look at it (needs cheats on, for example through **Open to LAN**):
+  ```
+  /tag @e[type=minecraft:horse,limit=1,sort=nearest] remove chatlink.mob
+  ```
+  Change `horse` to the mob you tamed. It keeps the viewer's name.
 
 ## The full table
 
